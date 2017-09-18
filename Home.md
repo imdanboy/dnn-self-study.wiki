@@ -1,5 +1,7 @@
 # reference paper
 
+- [Deep Residual Learning for Image Recognition](https://arxiv.org/pdf/1512.03385.pdf)
+- [SPEECH RECOGNITION WITH DEEP RECURRENT NEURAL NETWORKS](https://arxiv.org/pdf/1303.5778v1.pdf)
 - [Sequence Transduction with Recurrent Neural Networks](https://arxiv.org/pdf/1211.3711.pdf)
 - [Neural Turing Machines](https://arxiv.org/pdf/1410.5401.pdf)
 - [Deep Speech 2: End-to-End Speech Recognition in English and Mandarin](https://arxiv.org/abs/1512.02595v1)
@@ -11,6 +13,7 @@
 ## Luong style attention machanism
 - [Effective Approaches to Attention-based Neural Machine Translation](http://aclweb.org/anthology/D15-1166)
 ## cnn + ctc
+- [Residual Convolutional CTC Networks for Automatic Speech Recognition](https://arxiv.org/pdf/1702.07793.pdf)
 - [Towards End-to-End Speech Recognition with Deep Convolutional Neural Networks](https://arxiv.org/pdf/1701.02720.pdf)
 ## ctc + seq2seq
 - [Advances in Joint CTC-Attention based End-to-End Speech Recognition with a Deep CNN Encoder and RNN-LM](https://arxiv.org/pdf/1706.02737.pdf)
