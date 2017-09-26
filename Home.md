@@ -4,6 +4,7 @@
 - [SPEECH RECOGNITION WITH DEEP RECURRENT NEURAL NETWORKS](https://arxiv.org/pdf/1303.5778v1.pdf)
 - [Sequence Transduction with Recurrent Neural Networks](https://arxiv.org/pdf/1211.3711.pdf)
 - [Neural Turing Machines](https://arxiv.org/pdf/1410.5401.pdf)
+- [Joint CTC/attention decoding for end-to-end speech recognition](http://aclweb.org/anthology/P17-1048)
 - [Deep Speech 2: End-to-End Speech Recognition in English and Mandarin](https://arxiv.org/abs/1512.02595v1)
 - [Online and Linear-Time Attention by Enforcing Monotonic Alignments](https://arxiv.org/pdf/1704.00784.pdf)
 - [END-TO-END ATTENTION-BASED LARGE VOCABULARY SPEECH RECOGNITION](https://arxiv.org/pdf/1508.04395.pdf)
